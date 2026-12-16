@@ -8,7 +8,7 @@ and to parts of Tensorflow with limited results.
 
 ## Modifications
 
-- Modified by Natalie Kaufhold, November 2026
+- Modified by Natalie Kaufhold, December 2026
 
 ## Installation
 Prerequisites:
@@ -19,14 +19,12 @@ Prerequisites:
 1. pip install build
 2. clone this repository
 3. cd ./kieker-lang-pack-python
-4. run python3 -m build 
-5. pip install dist/kieker_monitoring_for_python-0.0.2.tar.gz
-6. pip install -r requirements.txt
+4. python3 -m build
+5. pip install dist/kieker_monitoring_for_python-0.0.10.tar.gz
 
 ### From PyPi:
 
 1. pip install kieker-monitoring-for-python
-2. pip install -r requirements.txt
 
 ## Instrumentation
 
